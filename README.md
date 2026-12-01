@@ -2,7 +2,7 @@
 
 Official distribution site: https://cnqpc.github.io/tomixnotes-android-download/
 
-Direct APK download: https://github.com/cnqpc/tomixnotes-android-download/releases/latest/download/MyMoney.apk
+Direct APK download: https://github.com/cnqpc/tomixnotes-android-download/releases/latest/download/TOMIXNotes.apk
 
 Privacy policy: https://cnqpc.github.io/tomixnotes-android-download/privacy.html
 
